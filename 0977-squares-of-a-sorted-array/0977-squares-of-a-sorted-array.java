@@ -1,21 +1,23 @@
 class Solution {
     public int[] sortedSquares(int[] nums) {
-        // int [] n = new int[num]
-        int n = nums.length;
-        int result [] = new int [n];
-        int left = 0;
-        int right = n - 1;
-        int index  = n - 1;
+        int n = nums.length ;
+        int i = 0 ;
+        int j = nums.length - 1 ;
+        int result[] = new int [n];
+        int k = nums.length-1;
 
-        while (left <= right) {
-            if (Math.abs(nums[left]) > Math.abs(nums[right])) {
-                result[index] = nums[left] * nums[left] ;
-                left++;
-            }else {
-                result[index] = nums[right] *  nums[right];
-                right--;
+        while ( i <= j ){
+            int left = nums[i] * nums[i] ;
+            int right = nums[j] * nums[j] ;
+
+            if(left > right) {
+                result[k] = left;
+                i++;
+            }else{
+                result[k] = right;
+                j--;
             }
-            index--;
+            k--;
         }
         return result;
     }
