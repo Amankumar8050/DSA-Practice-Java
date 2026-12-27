@@ -101,6 +101,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0162-find-peak-element](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0410-split-array-largest-sum) |
@@ -136,6 +137,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0374-guess-number-higher-or-lower) |
@@ -279,6 +281,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0410-split-array-largest-sum) |
 ## Interactive
 |  |
@@ -312,4 +315,8 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0493-reverse-pairs) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
