@@ -172,6 +172,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0020-valid-parentheses) |
@@ -219,6 +220,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0169-majority-element) |
@@ -320,6 +322,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
