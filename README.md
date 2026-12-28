@@ -109,6 +109,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0493-reverse-pairs](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0493-reverse-pairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/1552-magnetic-force-between-two-balls) |
 ## Two Pointers
@@ -225,6 +226,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -319,4 +321,5 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
