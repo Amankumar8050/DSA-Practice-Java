@@ -161,6 +161,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0412-fizz-buzz) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/3700-number-of-zigzag-arrays-ii) |
 ## Dynamic Programming
 |  |
@@ -179,6 +180,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0383-ransom-note](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0383-ransom-note) |
+| [0412-fizz-buzz](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0796-rotate-string) |
 ## String Matching
@@ -276,6 +278,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0412-fizz-buzz) |
 ## Ternary Search
 |  |
 | ------- |
