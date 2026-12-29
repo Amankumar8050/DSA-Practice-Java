@@ -1,24 +1,20 @@
 class Solution {
     public int characterReplacement(String s, int k) {
-        int low = 0 ;
-        int maxlen = 0 ;
-        int maxfreq = 0 ;
-        HashMap<Character , Integer> map = new HashMap<>();
+        int low = 0 ; 
+        int max_frequency = 0 ;
+        int res = 0 ;
+        int freq[] = new int[256];
 
-        for(int high = 0 ; high < s.length(); high++) {
-            char ch = s.charAt(high);
-            map.put(ch , map.getOrDefault(ch , 0) + 1);
+        for (int high = 0 ; high < s.length(); high++) {
+            freq[s.charAt(high)]++;
+            max_frequency = Math.max(max_frequency , freq[s.charAt(high)]);
 
-            maxfreq = Math.max(maxfreq , map.get(ch));
-
-            while ((high - low + 1) - maxfreq > k) {
-                char left = s.charAt(low);
-                map.put(left , map.get(left) - 1);
+            while((high - low + 1) - max_frequency > k) {
+                freq[s.charAt(low)]--;
                 low++;
             }
-            int windowlenght = high - low + 1 ;
-            maxlen = Math.max(windowlenght,maxlen);
+            res = Math.max(res , (high - low + 1));
         }
-        return maxlen;
+        return res;
     }
 }
