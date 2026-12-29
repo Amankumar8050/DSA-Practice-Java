@@ -179,6 +179,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0383-ransom-note](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0383-ransom-note) |
+| [0424-longest-repeating-character-replacement](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0796-rotate-string) |
 ## String Matching
 |  |
@@ -227,6 +228,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0217-contains-duplicate](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0383-ransom-note) |
+| [0424-longest-repeating-character-replacement](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 ## Bit Manipulation
@@ -324,5 +326,6 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
