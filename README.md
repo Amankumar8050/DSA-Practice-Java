@@ -126,6 +126,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0977-squares-of-a-sorted-array) |
@@ -207,6 +208,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | ------- |
 | [0002-add-two-numbers](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -231,6 +233,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0073-set-matrix-zeroes](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0268-missing-number) |
@@ -341,4 +344,5 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
