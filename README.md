@@ -129,6 +129,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0876-middle-of-the-linked-list](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
@@ -209,6 +210,7 @@ B.Tech CSE (AI & ML) | Government Engineering College Khagaria
 | [0002-add-two-numbers](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0142-linked-list-cycle-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/Amankumar8050/DSA-Practice-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
